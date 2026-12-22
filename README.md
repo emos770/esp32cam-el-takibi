@@ -23,3 +23,4 @@ Kamera, eli algılayıp onu görüntünün ortasında tutacak şekilde hareket e
 
 ## Demo Videosu
 
+https://github.com/user-attachments/assets/f06aa1af-de38-433c-b812-65866a5951c3
